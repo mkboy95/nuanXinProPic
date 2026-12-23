@@ -1,6 +1,6 @@
 {
-  "lastUpdated": 1797976337.617559,
-  "cdnTag": "v1.2.57",
+  "lastUpdated": 1798062797.222188,
+  "cdnTag": "v1.2.58",
   "series": {
     "desktop": {
       "count": 608,
@@ -48,9 +48,20 @@
     "desktop": 608,
     "mobile": 755,
     "avatar": 503,
-    "bing": 2765
+    "bing": 2766
   },
   "releases": [
+    {
+      "tag": "v1.2.58",
+      "date": "2026-12-24",
+      "added": {
+        "desktop": 0,
+        "mobile": 0,
+        "avatar": 0,
+        "bing": 1
+      },
+      "publisher": "github-actions[bot]"
+    },
     {
       "tag": "v1.2.57",
       "date": "2026-12-23",
